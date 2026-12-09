@@ -299,7 +299,7 @@ main { overflow: clip; }
   height: 100%;
   display: block;
   object-fit: cover;
-  object-position: center 54%;
+  object-position: center 13%;
 }
 .section { position: relative; width: min(100% - 2rem, 920px); margin-inline: auto; padding: clamp(2.4rem, 5vw, 4rem) .45rem; }
 .section-icon { color: var(--gold); margin-bottom: .45rem; }
@@ -425,7 +425,6 @@ address { margin: .45em 0 0; color: var(--muted); font-style: normal; }
     height: clamp(355px, 108vw, 550px);
     margin-top: -.65rem;
   }
-  .hero-photo img { object-position: center 65%; }
 }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; scroll-behavior: auto !important; }
