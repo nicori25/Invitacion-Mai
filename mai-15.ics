@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Invitacion Mai//Mis 15//ES
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:mai-mis15-20270123@invitacion-mai
+DTSTAMP:20261209T000000Z
+DTSTART:20270124T000000Z
+SUMMARY:Mai · Mis 15 años
+LOCATION:Salón ARA\, Gral. Alvear 1625\, B1841 Monte Grande\,
+  Provincia de Buenos Aires\, Argentina
+DESCRIPTION:Sábado 23 de enero de 2027 a las 21:00 (Argentina).
+END:VEVENT
+END:VCALENDAR

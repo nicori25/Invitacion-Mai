@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#160e0a">
+  <meta name="description" content="Mis 15 años · Mai · 23 de enero de 2027">
+  <title>Mai · Mis 15 años</title>
+  <link rel="icon" href="assets/seal.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/invitation.js" defer></script>
+</head>
+<body>
+  <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="icon-location" viewBox="0 0 24 24"><path d="M20 10c0 5-8 11-8 11s-8-6-8-11a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></symbol>
+    <symbol id="icon-calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v5m10-5v5M3 11h18m-13 5h3m3 0h3"/></symbol>
+    <symbol id="icon-music" viewBox="0 0 24 24"><path d="M9 18V5l12-2v12M9 9l12-2"/><ellipse cx="6" cy="18" rx="3" ry="2"/><ellipse cx="18" cy="15" rx="3" ry="2"/></symbol>
+    <symbol id="icon-pause" viewBox="0 0 24 24"><path d="M9 5v14m6-14v14"/></symbol>
+    <symbol id="icon-arrow" viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"/></symbol>
+    <symbol id="icon-sparkle" viewBox="0 0 24 24"><path d="M12 2c0 6 4 10 10 10-6 0-10 4-10 10 0-6-4-10-10-10 6 0 10-4 10-10Z"/></symbol>
+  </svg>
+
+  <section id="cover" class="cover" aria-labelledby="cover-name" hidden>
+    <div class="frame" aria-hidden="true"></div>
+    <div class="botany botany-top" aria-hidden="true"></div>
+    <div class="botany botany-bottom" aria-hidden="true"></div>
+    <div class="particles" aria-hidden="true"></div>
+    <div class="cover-inner">
+      <header class="cover-heading">
+        <p class="eyebrow ornament">MAI · MIS 15 AÑOS</p>
+        <h1 id="cover-name">Tenés una invitación</h1>
+      </header>
+      <div class="envelope">
+        <div class="envelope-back"></div>
+        <div class="letter" aria-hidden="true"><span>Mai</span><small>MIS 15 AÑOS</small></div>
+        <div class="pocket"></div>
+        <div class="flap-shadow"></div>
+        <div class="flap"></div>
+        <button id="open-invitation" class="seal" aria-label="Abrir invitación">
+          <span aria-hidden="true">M</span>
+        </button>
+      </div>
+      <p class="hint">Tocá el sello para abrir</p>
+      <p class="cover-date"><time datetime="2027-01-23">23 · 01 · 2027</time></p>
+    </div>
+  </section>
+
+  <main id="invitation">
+    <header class="hero">
+      <div class="frame" aria-hidden="true"></div>
+      <div class="botany botany-top" aria-hidden="true"></div>
+      <div class="botany botany-bottom" aria-hidden="true"></div>
+      <div class="particles" aria-hidden="true"></div>
+      <div class="hero-inner">
+        <div class="crest" aria-hidden="true">♕</div>
+        <h1 id="invitation-title" class="signature" tabindex="-1">Mai</h1>
+        <p class="eyebrow ornament">MIS 15 AÑOS</p>
+      </div>
+      <picture class="hero-photo">
+        <source media="(max-width: 560px)" srcset="assets/photos/mai-2-thumb.webp 480w, assets/photos/mai-2.webp 1200w" sizes="100vw">
+        <img src="assets/photos/mai-2.webp" alt="Mai sentada en un columpio de madera" width="1200" height="1600">
+      </picture>
+    </header>
+
+    <section id="fiesta" class="section details reveal" aria-labelledby="details-title">
+      <svg class="icon section-icon" aria-hidden="true"><use href="#icon-location"/></svg>
+      <h2 id="details-title">La fiesta</h2>
+      <p class="venue">Salón ARA</p>
+      <p>Sábado 23 de enero de 2027 · 21:00 hs</p>
+      <address>Gral. Alvear 1625, B1841 Monte Grande<br>Provincia de Buenos Aires, Argentina</address>
+      <div class="actions">
+        <a class="button primary" href="https://www.google.com/maps/search/?api=1&amp;query=Gral.%20Alvear%201625%2C%20B1841%20Monte%20Grande%2C%20Buenos%20Aires%2C%20Argentina" target="_blank" rel="noopener">Cómo llegar <svg class="icon" aria-hidden="true"><use href="#icon-arrow"/></svg></a>
+        <a class="button" href="mai-15.ics" download><svg class="icon" aria-hidden="true"><use href="#icon-calendar"/></svg> Agregar al calendario</a>
+      </div>
+    </section>
+
+    <section class="section countdown reveal" aria-labelledby="countdown-title">
+      <svg class="icon section-icon" aria-hidden="true"><use href="#icon-sparkle"/></svg>
+      <h2 id="countdown-title">Falta para mi fiesta</h2>
+      <div id="countdown-clock" class="clock" role="timer" aria-label="Tiempo restante">
+        <div><strong data-unit="days">—</strong><span>Días</span></div>
+        <div><strong data-unit="hours">—</strong><span>Horas</span></div>
+        <div><strong data-unit="minutes">—</strong><span>Minutos</span></div>
+        <div><strong data-unit="seconds">—</strong><span>Segundos</span></div>
+      </div>
+      <p id="countdown-finished" hidden>¡Llegó el gran día!</p>
+    </section>
+
+    <section id="gallery" class="section gallery reveal" aria-labelledby="gallery-title" hidden>
+      <h2 id="gallery-title" class="ornament">Galería</h2>
+      <div id="gallery-grid" class="gallery-grid"></div>
+    </section>
+
+    <section class="section dress reveal" aria-labelledby="dress-title">
+      <svg class="icon section-icon" aria-hidden="true"><use href="#icon-sparkle"/></svg>
+      <h2 id="dress-title">Código de vestimenta</h2>
+      <p class="venue">Elegante</p>
+      <p>Por favor, evitá el plateado, el azul y el bordó.</p>
+    </section>
+
+    <footer class="closing">
+      <div class="botany botany-bottom" aria-hidden="true"></div>
+      <div class="section rsvp reveal">
+        <h2>Confirmá tu asistencia</h2>
+        <a class="button primary" href="https://wa.me/5491168180104?text=%C2%A1Hola%2C%20Mai%21%20Soy%20%5Btu%20nombre%5D%20y%20confirmo%20mi%20asistencia%20a%20tus%2015%20a%C3%B1os.%20%C2%A1Gracias%20por%20invitarme%21" target="_blank" rel="noopener">Confirmar por WhatsApp <svg class="icon" aria-hidden="true"><use href="#icon-arrow"/></svg></a>
+        <p class="signature farewell">¡Te espero!</p>
+        <div class="ornament closing-mark" aria-hidden="true">♡</div>
+      </div>
+    </footer>
+  </main>
+
+  <audio id="soundtrack" preload="none" loop></audio>
+  <button id="music" class="music" type="button" aria-label="Reproducir Titanium" hidden><svg class="icon" aria-hidden="true"><use href="#icon-music"/></svg></button>
+  <p id="music-status" class="music-status" role="status" hidden></p>
+
+  <dialog id="lightbox" class="lightbox" aria-label="Foto ampliada">
+    <div class="lightbox-toolbar">
+      <button id="previous-photo" type="button" aria-label="Foto anterior">‹</button>
+      <span id="photo-position" aria-live="polite"></span>
+      <button id="next-photo" type="button" aria-label="Foto siguiente">›</button>
+      <button id="close-photo" type="button" aria-label="Cerrar foto">×</button>
+    </div>
+    <img id="full-photo" alt="">
+  </dialog>
+</body>
+</html>
