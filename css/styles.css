@@ -258,7 +258,7 @@ h2 { font-size: clamp(2.1rem, 5vw, 3.15rem); }
 .is-opening .letter { transform: translateY(-67%); }
 
 main { overflow: clip; }
-.hero { padding-top: clamp(3rem, 8vw, 5rem); }
+.hero { padding: clamp(3rem, 8vw, 5rem) 0 clamp(1.65rem, 5vw, 3rem); }
 .hero .frame { bottom: 2rem; mask-image: linear-gradient(black 30%, transparent 88%); }
 
 .hero-inner { position: relative; z-index: 2; }
@@ -267,24 +267,20 @@ main { overflow: clip; }
 .hero .eyebrow { font: 400 clamp(1rem, 3vw, 1.5rem)/1.4 var(--serif); letter-spacing: .43em; }
 .hero-photo {
   display: block;
-  max-width: 1100px;
-  height: clamp(340px, 60vw, 675px);
-  margin: -1.3rem auto 0;
-  mask-image: linear-gradient(to bottom, transparent, black 19%, black 73%, transparent 100%),
-    linear-gradient(to right, transparent, black 12%, black 88%, transparent);
-  mask-composite: intersect;
+  width: min(100% - 3.5rem, 500px);
+  margin: clamp(1.25rem, 4vw, 2.1rem) auto 0;
 }
 .hero-photo img {
-  width: 100%;
-  height: 100%;
   display: block;
-  object-fit: cover;
-  object-position: center 13%;
+  width: 100%;
+  height: auto;
+  outline: 1px solid var(--line);
+  outline-offset: 4px;
+  box-shadow: 0 14px 34px #0009;
 }
 .section { position: relative; width: min(100% - 2rem, 920px); margin-inline: auto; padding: clamp(2.4rem, 5vw, 4rem) .45rem; }
 .section-icon { color: var(--silver); margin-bottom: .45rem; }
 .details {
-  margin-top: clamp(-88px, -8vw, -48px);
   width: min(100% - 2rem, 720px);
   z-index: 2;
   border: 1px solid var(--line);
@@ -397,14 +393,6 @@ address { margin: .45em 0 0; color: var(--muted); font-style: normal; }
   .gallery-grid { grid-template-columns: repeat(5, minmax(0, 1fr)); }
   .gallery-grid button:first-child { grid-column: auto; }
   .gallery-grid button:first-child img { aspect-ratio: 3 / 4; object-position: center; }
-}
-@media (max-width: 560px) {
-
-  .hero-photo {
-    mask-image: linear-gradient(to bottom, transparent, black 15%, black 79%, transparent);
-    height: clamp(355px, 108vw, 550px);
-    margin-top: -.65rem;
-  }
 }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; scroll-behavior: auto !important; }
