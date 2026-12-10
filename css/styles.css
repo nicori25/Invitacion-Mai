@@ -73,22 +73,6 @@ h2 { font-size: clamp(2.1rem, 5vw, 3.15rem); }
 }
 .ornament::after { transform: scaleX(-1); }
 
-.hero {
-  position: relative;
-  isolation: isolate;
-  background:
-    radial-gradient(ellipse at 50% 40%, #33333382, transparent 60%),
-    repeating-conic-gradient(from -28deg at 50% 104%, #0f0f0f 0deg, #1c1c1c 11deg, #101010 22deg);
-}
-.hero::before {
-  content: '';
-  position: absolute;
-  z-index: -1;
-  inset: 0;
-  background: linear-gradient(120deg, transparent 12%, #9a9a9a25 19%, transparent 25%, transparent 76%, #97979722 82%, transparent 90%),
-    radial-gradient(ellipse, transparent 35%, #0b0b0bc7 100%);
-  pointer-events: none;
-}
 .cover {
   position: fixed;
   z-index: 5;
@@ -275,53 +259,59 @@ main { overflow: clip; }
   box-shadow: 0 0 36px #19191973;
 }
 .hero {
+  position: relative;
+  isolation: isolate;
   display: grid;
-  grid-template-columns: minmax(0, 1fr);
-  grid-template-rows: auto minmax(0, 1fr) auto;
-  align-items: center;
-  gap: clamp(.7rem, 2.2svh, 1.35rem);
+  justify-items: center;
+  grid-template-rows: minmax(0, 1fr);
   height: 100vh;
   height: 100svh;
-  min-height: 270px;
-  padding: clamp(1.15rem, 4svh, 2.5rem) clamp(1.2rem, 5vw, 4rem);
+  overflow: clip;
+  background: var(--ink);
 }
-.hero .frame { inset: clamp(.6rem, 2vw, 1.45rem); }
-.hero-inner { position: relative; }
-.crest { color: var(--silver); font-size: 1.5rem; line-height: 1; }
-.hero .signature {
-  font-size: clamp(4rem, min(21vw, 14svh), 9rem);
-  line-height: .91;
-  padding: .11em .16em .03em 0;
+.hero::before {
+  content: '';
+  position: absolute;
+  z-index: -1;
+  inset: -24px;
+  background: linear-gradient(#14141455, #0b0b0bcc),
+    url('../assets/photos/mai-3-thumb.webp') center 46% / cover no-repeat;
+  filter: blur(20px) grayscale(1);
 }
-.hero .eyebrow { font: 400 clamp(1rem, 3vw, 1.5rem)/1.4 var(--serif); letter-spacing: .43em; }
-.hero-photo { display: block; height: 100%; min-height: 0; }
+.hero-portrait {
+  position: relative;
+  width: min(100%, 75vh);
+  width: min(100%, 75svh);
+  height: 100%;
+}
+.hero-photo { display: block; height: 100%; }
 .hero-photo img {
   display: block;
   width: 100%;
   height: 100%;
-  object-fit: contain;
+  object-fit: cover;
 }
-.hero-next {
-  justify-self: center;
-  display: inline-flex;
-  align-items: center;
-  gap: .55rem;
-  min-height: 44px;
-  color: var(--text);
-  font: 500 .83rem/1.2 system-ui, sans-serif;
-  text-decoration: none;
+.hero-inner {
+  position: absolute;
+  inset: 0 0 auto;
+  height: 15%;
+  display: grid;
+  align-content: center;
+  justify-items: center;
+  gap: .45svh;
+  background: linear-gradient(#080808db, #08080886 73%, transparent);
 }
-.hero-next span { font-size: 1.15rem; }
-.hero-next:hover { text-decoration: underline; }
-@media (min-width: 720px) and (min-aspect-ratio: 1/1) {
-  .hero {
-    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
-    grid-template-rows: minmax(0, 1fr) auto;
-    column-gap: clamp(1.5rem, 6vw, 6rem);
-  }
-  .hero-inner { justify-self: end; width: min(100%, 440px); }
-  .hero-photo { width: min(100%, 580px); }
-  .hero-next { grid-column: 1 / -1; }
+.hero .signature {
+  color: #f3f3f3;
+  font-size: min(16vw, 8svh);
+  line-height: 1;
+  padding-inline-end: .12em;
+}
+.hero .eyebrow {
+  color: #f3f3f3;
+  font: 500 clamp(.57rem, 1.85svh, 1rem)/1.15 system-ui, sans-serif;
+  letter-spacing: .28em;
+  text-shadow: 0 1px 3px #000;
 }
 .section { position: relative; width: min(100% - 2rem, 920px); margin-inline: auto; padding: clamp(2.4rem, 5vw, 4rem) .45rem; }
 .section-icon { color: var(--silver); margin-bottom: .45rem; }
