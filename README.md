@@ -17,7 +17,7 @@ Abrí `http://localhost:3000/`. Tocá el sello para abrir la invitación e inici
 1. Subí el contenido de esta carpeta a la raíz del repositorio, incluidos `assets/`, `css/`, `js/` y `mai-15.ics`.
 2. En GitHub, abrí **Settings → Pages**.
 3. En **Build and deployment**, elegí **Deploy from a branch**. Seleccioná la rama que contiene los archivos y la carpeta **/ (root)**. Guardá.
-4. Cuando termine la publicación, abrí la URL que muestra GitHub Pages y probá el sello, el audio, las cinco fotos y los botones. El botón de calendario abre Google Calendar con el evento precompletado. La hora de fin sugerida es editable antes de guardar.
+4. Cuando termine la publicación, abrí la URL que muestra GitHub Pages y probá el sello, el audio, las cinco fotos y los botones.
 
 ## Archivos
 
@@ -29,4 +29,4 @@ Abrí `http://localhost:3000/`. Tocá el sello para abrir la invitación e inici
 - `assets/fonts/` contiene Great Vibes y Cormorant Garamond, con sus licencias SIL OFL.
 - `mai-15.ics` contiene el evento. Las 21:00 del sábado en Argentina equivalen a las 00:00 UTC del domingo 24 de enero.
 
-Para cambiar la fecha, actualizá el texto y el atributo `datetime` del HTML, `eventStart` en JavaScript las fechas del enlace de Google Calendar en el HTML y `DTSTART` en el archivo `.ics`.
+Para cambiar la fecha, actualizá el texto y el atributo `datetime` del HTML, `eventStart` en JavaScript y `DTSTART` en el archivo `.ics`.
