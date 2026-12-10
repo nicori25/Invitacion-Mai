@@ -107,7 +107,6 @@ clockInterval = window.setInterval(updateCountdown, 250);
 updateCountdown();
 
 const photos = [
-  { id: 3, alt: 'Mai de pie junto a una baranda, vestida de negro' },
   { id: 5, alt: 'Mai sentada al aire libre en el parque' },
   { id: 4, alt: 'Mai junto a una puerta de madera, vestida de negro' },
   { id: 1, alt: 'Mai mirando a cámara en un columpio de madera' },
